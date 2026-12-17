@@ -1,0 +1,37 @@
+name: Quet anh
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tu-khoa/**"]
+permissions:
+  contents: write
+concurrency:
+  group: quet-anh
+  cancel-in-progress: false
+jobs:
+  quet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install pillow
+      - name: Quet va tim anh
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          UNSPLASH_KEY: ${{ secrets.UNSPLASH_KEY }}
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
+        run: python quet.py
+      - name: Luu ket qua
+        run: |
+          git config user.name "kho-anh-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Không có thay đổi"; exit 0; fi
+          git commit -m "Quét ảnh tự động $(date -u +%F\ %H:%M)"
+          git pull --rebase -X theirs origin main
+          git push

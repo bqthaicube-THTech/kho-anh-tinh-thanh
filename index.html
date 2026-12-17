@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kho ảnh tỉnh thành - TH17 TECH</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#111;color:#eee}
+header{padding:16px 20px;background:#1b1b1b;position:sticky;top:0;z-index:5}
+h1{margin:0 0 6px;font-size:20px} .sub{color:#aaa;font-size:13px}
+a{color:#ffd54f} main{padding:16px 20px;max-width:1200px;margin:auto}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+select,input,.btn{background:#2a2a2a;color:#eee;border:1px solid #444;border-radius:6px;padding:7px 10px;font-size:14px;text-decoration:none}
+.canh{background:#1b1b1b;border-radius:10px;padding:12px;margin:14px 0}
+.canh h3{margin:0 0 4px;font-size:16px} .kw{color:#9ad;font-size:12px;margin-bottom:8px}
+.tag{font-size:12px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.ok{background:#1e6b34}.thieu{background:#8a5a00}.chua{background:#7a2323}.user{background:#1d4f91}
+.g{display:flex;gap:8px;overflow-x:auto}
+.g figure{margin:0;flex:0 0 auto;width:170px}
+.g img{width:170px;height:250px;object-fit:cover;border-radius:6px;background:#333}
+.g figcaption{font-size:11px;color:#aaa;margin-top:3px;line-height:1.3}
+</style></head><body>
+<header><h1>Kho ảnh tỉnh thành · TH17 TECH</h1>
+<div class="sub" id="cn">Đang tải...</div>
+<div class="bar"><select id="tinh"></select><select id="tt"><option value="">Mọi trạng thái</option><option>Đã có (ảnh bạn gửi)</option><option>Đã đủ</option><option>Thiếu ảnh</option><option>Chưa có ảnh</option></select>
+<a class="btn" id="addkw" target="_blank">+ Thêm danh sách từ khóa</a>
+<a class="btn" id="run" target="_blank">Quét ngay</a></div></header>
+<main id="m"></main>
+<script>
+const repo=location.hostname.endsWith("github.io")?{o:location.hostname.split(".")[0],r:location.pathname.split("/")[1]}:{o:"bqthaicube-THTech",r:"kho-anh-tinh-thanh"};
+const gh=`https://github.com/${repo.o}/${repo.r}`;
+addkw.href=gh+"/new/main/tu-khoa"; run.href=gh+"/actions/workflows/quet-anh.yml";
+fetch("tien-do.json?"+Date.now()).then(r=>r.json()).then(d=>{
+ cn.textContent="Cập nhật lần cuối: "+d.cap_nhat+" · web tự quét 15 phút/lần";
+ const ts=[...new Set(d.canh.map(c=>c.tinh))]; tinh.innerHTML='<option value="">Mọi tỉnh</option>'+ts.map(t=>`<option>${t}</option>`).join("");
+ const cls=t=>t.startsWith("Đã có")?"user":t=="Đã đủ"?"ok":t=="Thiếu ảnh"?"thieu":"chua";
+ function ve(){m.innerHTML=d.canh.filter(c=>(!tinh.value||c.tinh==tinh.value)&&(!tt.value||c.trang_thai==tt.value)).map(c=>
+ `<div class="canh"><h3>${c.tinh} / ${c.canh}<span class="tag ${cls(c.trang_thai)}">${c.trang_thai} ${c.so_anh}/${c.can}</span>
+ <a class="tag" style="background:#333" target="_blank" href="${gh}/upload/main/anh/${c.tinh}/${c.canh}">Tải ảnh lên</a></h3>
+ <div class="kw">${c.vi.join("; ")} | ${c.en.join("; ")}</div>
+ <div class="g">${c.anh.map(a=>`<figure><a href="${a.file}" target="_blank"><img loading="lazy" src="${a.file}"></a><figcaption>${(a.src||"").split("/")[0]} · ${a.license||""}<br>${a.author||""}</figcaption></figure>`).join("")||"<i style='color:#777'>Chưa có ảnh</i>"}</div></div>`).join("")||"Chưa có từ khóa nào. Bấm “Thêm danh sách từ khóa”."}
+ tinh.onchange=tt.onchange=ve; ve();
+}).catch(e=>cn.textContent="Chưa có dữ liệu: "+e);
+</script></body></html>

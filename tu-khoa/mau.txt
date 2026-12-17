@@ -1,0 +1,6 @@
+# Mẫu danh sách từ khóa. Sao chép thành tu-khoa/<ten-tinh>.txt (không bắt đầu bằng "mau") để web bắt đầu quét.
+# tinh: phu-tho
+# moi-canh: 3
+# Mỗi dòng: tên cảnh | từ khóa tiếng Việt (cách nhau dấu ;) | từ khóa tiếng Anh (cách nhau dấu ;)
+t1-c1 | Đền Hùng; Phú Thọ | Hung Kings Temple; Phu Tho
+t1-c2 | hát xoan; lễ hội | Xoan singing; Vietnam festival
