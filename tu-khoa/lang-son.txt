@@ -1,12 +1,13 @@
 # tinh: lang-son
 # moi-canh: 3
-t1-c1 | Lạng Sơn; núi đồi biên giới | Lang Son Vietnam; northern Vietnam mountains
-t1-c2 | cửa khẩu Hữu Nghị; cổng biên giới | Huu Nghi border gate; Vietnam China border
-t1-c3 | núi Tô Thị; Vọng Phu | Lang Son rock; mountain pagoda Vietnam
-t1-c4 | động Tam Thanh; hang động | Tam Thanh cave; limestone cave Vietnam
-t1-c5 | thành nhà Mạc; di tích | ancient citadel Vietnam; old stone wall
-t1-c6 | chợ Kỳ Lừa; chợ đêm | Ky Lua market; Vietnam night market
-t1-c7 | vịt quay Lạng Sơn; lợn quay | roast duck Vietnam; roast pork Vietnam
-t1-c8 | phở chua; khâu nhục | Vietnamese noodles; Vietnamese braised pork
-t1-c9 | hát then; đàn tính; dân tộc Tày Nùng | Tay people Vietnam; ethnic minority Vietnam
-t1-c10 | hoa đào; lễ hội Kỳ Cùng; mùa xuân | Vietnam spring festival; peach blossom Vietnam
+# Kịch bản Lạng Sơn đã duyệt 17/12/2026 (tập 015)
+t1-c1 | núi đồi Lạng Sơn; vùng biên giới phía Bắc | Lang Son Vietnam; northern Vietnam mountains
+t1-c2 | núi Tô Thị; Vọng Phu | Lang Son rock; mountain pagoda Vietnam
+t1-c3 | động Tam Thanh; chùa trong hang | Tam Thanh cave; limestone cave temple Vietnam
+t1-c4 | ải Chi Lăng; thành cổ | Chi Lang pass; ancient citadel Vietnam
+t1-c5 | Mẫu Sơn; băng giá | Mau Son frost; Vietnam mountain frost snow
+t1-c6 | vịt quay Lạng Sơn; lợn quay | roast duck Vietnam; roast pork Vietnam
+t1-c7 | phở chua; khâu nhục | Vietnamese noodles; Vietnamese braised pork
+t1-c8 | núi đá vôi; hang động | limestone karst Vietnam; cave Vietnam
+t1-c9 | hát Then; đàn tính; dân tộc Tày Nùng | Tay people Vietnam; ethnic minority Vietnam; Vietnam spring festival
+t1-c10 | cửa khẩu Hữu Nghị; hoa đào | Huu Nghi border gate; Vietnam China border; peach blossom Vietnam
