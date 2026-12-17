@@ -1,4 +1,103 @@
 {
- "cap_nhat": "2026-12-17 09:05 UTC",
- "canh": []
+ "cap_nhat": "2026-12-17 09:09 UTC",
+ "canh": [
+  {
+   "tinh": "thu-nghiem",
+   "canh": "t1-c1",
+   "vi": [
+    "Vịnh Hạ Long",
+    "thuyền"
+   ],
+   "en": [
+    "Ha Long Bay",
+    "boats"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/thu-nghiem/t1-c1/01-openverse-8a6a7032ae67.jpg",
+     "src": "openverse/flickr",
+     "id": "8a6a7032-ae67-40d4-a8d3-4c6e8231d771",
+     "author": "T-Bao",
+     "page": "https://www.flickr.com/photos/107298423@N05/16297849406",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/",
+     "rong": 1024,
+     "cao": 1024
+    },
+    {
+     "file": "anh/thu-nghiem/t1-c1/02-openverse-59a84861b7ed.jpg",
+     "src": "openverse/flickr",
+     "id": "59a84861-b7ed-4198-8583-3992453f1f92",
+     "author": "manhhai",
+     "page": "https://www.flickr.com/photos/13476480@N07/52509008507",
+     "license": "PDM",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "rong": 760,
+     "cao": 1024
+    },
+    {
+     "file": "anh/thu-nghiem/t1-c1/03-openverse-53bff5d7a908.jpg",
+     "src": "openverse/flickr",
+     "id": "53bff5d7-a908-4512-aaac-85dfc23337d2",
+     "author": "manhhai",
+     "page": "https://www.flickr.com/photos/13476480@N07/52509967180",
+     "license": "PDM",
+     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "rong": 760,
+     "cao": 1024
+    }
+   ]
+  },
+  {
+   "tinh": "thu-nghiem",
+   "canh": "t1-c2",
+   "vi": [
+    "phở bò"
+   ],
+   "en": [
+    "pho bo vietnam"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/thu-nghiem/t1-c2/01-openverse-f3266258cc05.jpg",
+     "src": "openverse/flickr",
+     "id": "f3266258-cc05-4003-917e-a05e396f783f",
+     "author": "Saigon Time",
+     "page": "https://www.flickr.com/photos/117673294@N04/33158522888",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rong": 1024,
+     "cao": 1024
+    },
+    {
+     "file": "anh/thu-nghiem/t1-c2/02-openverse-2eefc5b20b3d.jpg",
+     "src": "openverse/flickr",
+     "id": "2eefc5b2-0b3d-417c-9c13-e0977e657630",
+     "author": "Saigon Time",
+     "page": "https://www.flickr.com/photos/117673294@N04/30368633548",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rong": 1024,
+     "cao": 1024
+    },
+    {
+     "file": "anh/thu-nghiem/t1-c2/03-openverse-28331ab08fe8.jpg",
+     "src": "openverse/flickr",
+     "id": "28331ab0-8fe8-410e-a1ab-d47ee84dc329",
+     "author": "Saigon Time",
+     "page": "https://www.flickr.com/photos/117673294@N04/29299964537",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "rong": 1024,
+     "cao": 1024
+    }
+   ]
+  }
+ ]
 }
