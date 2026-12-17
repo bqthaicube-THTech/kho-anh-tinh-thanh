@@ -1,8 +1,0 @@
-# tinh: thu-nghiem
-# moi-canh: 3
-t1-c1 | Vịnh Hạ Long; thuyền | Ha Long Bay; boats
-t1-c2 | phở bò | pho bo vietnam
-t1-c3 | cà phê phin | vietnamese coffee
-# thử lại
-# lần 3
-# lần 4
