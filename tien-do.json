@@ -1,12 +1,12 @@
 {
- "cap_nhat": "2026-12-17 09:30 UTC",
+ "cap_nhat": "2026-12-17 09:36 UTC",
  "canh": [
   {
    "tinh": "lang-son",
    "canh": "t1-c1",
    "vi": [
-    "Lạng Sơn",
-    "núi đồi biên giới"
+    "núi đồi Lạng Sơn",
+    "vùng biên giới phía Bắc"
    ],
    "en": [
     "Lang Son Vietnam",
@@ -28,82 +28,32 @@
      "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c1/02-unsplash-jVZpFX5i2hY.jpg",
-     "src": "unsplash",
-     "id": "jVZpFX5i2hY",
-     "author": "Silas Baisch",
-     "page": "https://unsplash.com/photos/aerial-photo-of-islet-jVZpFX5i2hY?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
+     "file": "anh/lang-son/t1-c1/02-pixabay-3525449.jpg",
+     "src": "pixabay",
+     "id": "3525449",
+     "author": "9500456",
+     "page": "https://pixabay.com/photos/landscape-vietnam-nature-asia-3525449/",
+     "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 1333,
-     "cao": 2000
+     "rong": 1280,
+     "cao": 893
     },
     {
-     "file": "anh/lang-son/t1-c1/03-unsplash-d6HUg6B0oVQ.jpg",
-     "src": "unsplash",
-     "id": "d6HUg6B0oVQ",
-     "author": "Sascha Budde",
-     "page": "https://unsplash.com/photos/a-river-running-through-a-lush-green-valley-d6HUg6B0oVQ?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
+     "file": "anh/lang-son/t1-c1/03-pixabay-4489681.jpg",
+     "src": "pixabay",
+     "id": "4489681",
+     "author": "hannghia",
+     "page": "https://pixabay.com/photos/landscape-mountain-valley-cloudy-4489681/",
+     "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 2000,
-     "cao": 1500
+     "rong": 1280,
+     "cao": 854
     }
    ]
   },
   {
    "tinh": "lang-son",
    "canh": "t1-c2",
-   "vi": [
-    "cửa khẩu Hữu Nghị",
-    "cổng biên giới"
-   ],
-   "en": [
-    "Huu Nghi border gate",
-    "Vietnam China border"
-   ],
-   "can": 3,
-   "so_anh": 3,
-   "trang_thai": "Đã đủ",
-   "anh": [
-    {
-     "file": "anh/lang-son/t1-c2/01-unsplash-WfB8letqgLc.jpg",
-     "src": "unsplash",
-     "id": "WfB8letqgLc",
-     "author": "Nelson Wong",
-     "page": "https://unsplash.com/photos/a-large-brick-building-with-a-steeple-and-a-tree-in-front-WfB8letqgLc?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
-     "license_url": "",
-     "rong": 1328,
-     "cao": 2000
-    },
-    {
-     "file": "anh/lang-son/t1-c2/02-unsplash-G4gO4R01rs.jpg",
-     "src": "unsplash",
-     "id": "G4gO4_R01rs",
-     "author": "gabriel xu",
-     "page": "https://unsplash.com/photos/majestic-multi-tiered-waterfall-cascading-through-lush-green-mountains-G4gO4_R01rs?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
-     "license_url": "",
-     "rong": 1333,
-     "cao": 2000
-    },
-    {
-     "file": "anh/lang-son/t1-c2/03-pixabay-8096092.jpg",
-     "src": "pixabay",
-     "id": "8096092",
-     "author": "pen_ash",
-     "page": "https://pixabay.com/photos/angkor-thom-gate-victory-gate-8096092/",
-     "license": "Pixabay Content License",
-     "license_url": "",
-     "rong": 853,
-     "cao": 1280
-    }
-   ]
-  },
-  {
-   "tinh": "lang-son",
-   "canh": "t1-c3",
    "vi": [
     "núi Tô Thị",
     "Vọng Phu"
@@ -117,18 +67,7 @@
    "trang_thai": "Đã đủ",
    "anh": [
     {
-     "file": "anh/lang-son/t1-c3/01-unsplash-BnchtWa3X8s.jpg",
-     "src": "unsplash",
-     "id": "BnchtWa3X8s",
-     "author": "dekosukii._.",
-     "page": "https://unsplash.com/photos/a-group-of-people-pose-in-traditional-attire-BnchtWa3X8s?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
-     "license_url": "",
-     "rong": 1125,
-     "cao": 2000
-    },
-    {
-     "file": "anh/lang-son/t1-c3/02-pixabay-10502957.jpg",
+     "file": "anh/lang-son/t1-c2/01-pixabay-10502957.jpg",
      "src": "pixabay",
      "id": "10502957",
      "author": "Chuotanhls",
@@ -139,7 +78,7 @@
      "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c3/03-pixabay-5893180.jpg",
+     "file": "anh/lang-son/t1-c2/02-pixabay-5893180.jpg",
      "src": "pixabay",
      "id": "5893180",
      "author": "仲崇军",
@@ -148,48 +87,59 @@
      "license_url": "",
      "rong": 853,
      "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c2/03-pixabay-4108962.jpg",
+     "src": "pixabay",
+     "id": "4108962",
+     "author": "Quangpraha",
+     "page": "https://pixabay.com/photos/lang-son-waterfall-vietnam-4108962/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 854,
+     "cao": 1280
     }
    ]
   },
   {
    "tinh": "lang-son",
-   "canh": "t1-c4",
+   "canh": "t1-c3",
    "vi": [
     "động Tam Thanh",
-    "hang động"
+    "chùa trong hang"
    ],
    "en": [
     "Tam Thanh cave",
-    "limestone cave Vietnam"
+    "limestone cave temple Vietnam"
    ],
    "can": 3,
    "so_anh": 3,
    "trang_thai": "Đã đủ",
    "anh": [
     {
-     "file": "anh/lang-son/t1-c4/01-unsplash-TXAIsi6cGD8.jpg",
-     "src": "unsplash",
-     "id": "TXAIsi6cGD8",
-     "author": "Yoav Aziz",
-     "page": "https://unsplash.com/photos/woman-in-traditional-dress-posing-for-photographer-at-temple-TXAIsi6cGD8?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
-     "license_url": "",
-     "rong": 1500,
-     "cao": 2000
-    },
-    {
-     "file": "anh/lang-son/t1-c4/02-pixabay-1269336.jpg",
+     "file": "anh/lang-son/t1-c3/01-pixabay-4538160.jpg",
      "src": "pixabay",
-     "id": "1269336",
-     "author": "falco",
-     "page": "https://pixabay.com/photos/cave-stalactite-cave-1269336/",
+     "id": "4538160",
+     "author": "ansgarscheffold",
+     "page": "https://pixabay.com/photos/etretat-beach-sunrise-normandy-4538160/",
      "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 960,
+     "rong": 853,
      "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c4/03-pixabay-2652711.jpg",
+     "file": "anh/lang-son/t1-c3/02-pixabay-5066180.jpg",
+     "src": "pixabay",
+     "id": "5066180",
+     "author": "d_alexander33",
+     "page": "https://pixabay.com/photos/mexico-cave-cenote-sinkhole-maya-5066180/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 897,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c3/03-pixabay-2652711.jpg",
      "src": "pixabay",
      "id": "2652711",
      "author": "lstrung90",
@@ -203,107 +153,107 @@
   },
   {
    "tinh": "lang-son",
-   "canh": "t1-c5",
+   "canh": "t1-c4",
    "vi": [
-    "thành nhà Mạc",
-    "di tích"
+    "ải Chi Lăng",
+    "thành cổ"
    ],
    "en": [
-    "ancient citadel Vietnam",
-    "old stone wall"
+    "Chi Lang pass",
+    "ancient citadel Vietnam"
    ],
    "can": 3,
    "so_anh": 3,
    "trang_thai": "Đã đủ",
    "anh": [
     {
-     "file": "anh/lang-son/t1-c5/01-unsplash-GwSWQuLZY6M.jpg",
-     "src": "unsplash",
-     "id": "GwSWQuLZY6M",
-     "author": "Michael DeMarco",
-     "page": "https://unsplash.com/photos/green-moss-on-gray-concrete-wall-GwSWQuLZY6M?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
+     "file": "anh/lang-son/t1-c4/01-pixabay-7065652.jpg",
+     "src": "pixabay",
+     "id": "7065652",
+     "author": "KYEimage",
+     "page": "https://pixabay.com/photos/couple-wedding-fog-forest-bride-7065652/",
+     "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 1333,
-     "cao": 2000
+     "rong": 853,
+     "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c5/02-unsplash-VXKBIYW6i8.jpg",
-     "src": "unsplash",
-     "id": "VXKBI-YW6i8",
-     "author": "Dibakar Roy",
-     "page": "https://unsplash.com/photos/crowd-watches-men-in-traditional-attire-during-a-festival-VXKBI-YW6i8?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
+     "file": "anh/lang-son/t1-c4/02-pixabay-6043641.jpg",
+     "src": "pixabay",
+     "id": "6043641",
+     "author": "harrypham2000",
+     "page": "https://pixabay.com/photos/building-landmark-landscape-6043641/",
+     "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 1333,
-     "cao": 2000
+     "rong": 853,
+     "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c5/03-unsplash-r5qkPaqkf84.jpg",
-     "src": "unsplash",
-     "id": "r5qkPaqkf84",
-     "author": "Dibakar Roy",
-     "page": "https://unsplash.com/photos/people-gathered-at-a-temple-during-a-festival-r5qkPaqkf84?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
+     "file": "anh/lang-son/t1-c4/03-pixabay-7402576.jpg",
+     "src": "pixabay",
+     "id": "7402576",
+     "author": "NguyenHoangThach",
+     "page": "https://pixabay.com/photos/pagoda-temple-religion-framed-pray-7402576/",
+     "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 1333,
-     "cao": 2000
+     "rong": 960,
+     "cao": 1280
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c5",
+   "vi": [
+    "Mẫu Sơn",
+    "băng giá"
+   ],
+   "en": [
+    "Mau Son frost",
+    "Vietnam mountain frost snow"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c5/01-pixabay-8802227.jpg",
+     "src": "pixabay",
+     "id": "8802227",
+     "author": "Chuotanhls",
+     "page": "https://pixabay.com/photos/road-scenery-hill-clouds-vietnam-8802227/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 852,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c5/02-pixabay-10427119.jpg",
+     "src": "pixabay",
+     "id": "10427119",
+     "author": "mokhaladmusavi",
+     "page": "https://pixabay.com/photos/art-portrait-woman-fashion-horizon-10427119/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 853,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c5/03-pixabay-2052641.jpg",
+     "src": "pixabay",
+     "id": "2052641",
+     "author": "whitedaemon",
+     "page": "https://pixabay.com/photos/girl-portrait-brunette-bangs-2052641/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 1280,
+     "cao": 1280
     }
    ]
   },
   {
    "tinh": "lang-son",
    "canh": "t1-c6",
-   "vi": [
-    "chợ Kỳ Lừa",
-    "chợ đêm"
-   ],
-   "en": [
-    "Ky Lua market",
-    "Vietnam night market"
-   ],
-   "can": 3,
-   "so_anh": 3,
-   "trang_thai": "Đã đủ",
-   "anh": [
-    {
-     "file": "anh/lang-son/t1-c6/01-pixabay-2685584.jpg",
-     "src": "pixabay",
-     "id": "2685584",
-     "author": "minhcuong",
-     "page": "https://pixabay.com/photos/flower-cactus-red-flowers-2685584/",
-     "license": "Pixabay Content License",
-     "license_url": "",
-     "rong": 720,
-     "cao": 1280
-    },
-    {
-     "file": "anh/lang-son/t1-c6/02-pixabay-2692183.jpg",
-     "src": "pixabay",
-     "id": "2692183",
-     "author": "minhcuong",
-     "page": "https://pixabay.com/photos/flower-tree-ornamental-2692183/",
-     "license": "Pixabay Content License",
-     "license_url": "",
-     "rong": 720,
-     "cao": 1280
-    },
-    {
-     "file": "anh/lang-son/t1-c6/03-unsplash-jciWLIfDKE.jpg",
-     "src": "unsplash",
-     "id": "jc-iWLIfDKE",
-     "author": "Vinh Thang",
-     "page": "https://unsplash.com/photos/a-building-with-a-sign-that-says-chua-tu-hue-jc-iWLIfDKE?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
-     "license_url": "",
-     "rong": 1325,
-     "cao": 2000
-    }
-   ]
-  },
-  {
-   "tinh": "lang-son",
-   "canh": "t1-c7",
    "vi": [
     "vịt quay Lạng Sơn",
     "lợn quay"
@@ -317,29 +267,7 @@
    "trang_thai": "Đã đủ",
    "anh": [
     {
-     "file": "anh/lang-son/t1-c7/01-unsplash-pTcexK1TB98.jpg",
-     "src": "unsplash",
-     "id": "pTcexK1TB98",
-     "author": "Amy Tran",
-     "page": "https://unsplash.com/photos/green-vegetable-on-brown-bread-pTcexK1TB98?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
-     "license_url": "",
-     "rong": 1124,
-     "cao": 2000
-    },
-    {
-     "file": "anh/lang-son/t1-c7/02-unsplash-uLmnVdviV7c.jpg",
-     "src": "unsplash",
-     "id": "uLmnVdviV7c",
-     "author": "Fujiphilm",
-     "page": "https://unsplash.com/photos/a-sandwich-and-a-bowl-of-food-on-a-table-uLmnVdviV7c?utm_source=shape_3d_hayho&utm_medium=referral",
-     "license": "Unsplash License",
-     "license_url": "",
-     "rong": 1333,
-     "cao": 2000
-    },
-    {
-     "file": "anh/lang-son/t1-c7/03-pixabay-4046658.jpg",
+     "file": "anh/lang-son/t1-c6/01-pixabay-4046658.jpg",
      "src": "pixabay",
      "id": "4046658",
      "author": "RitaE",
@@ -348,12 +276,34 @@
      "license_url": "",
      "rong": 1280,
      "cao": 966
+    },
+    {
+     "file": "anh/lang-son/t1-c6/02-pixabay-5033970.jpg",
+     "src": "pixabay",
+     "id": "5033970",
+     "author": "4666192",
+     "page": "https://pixabay.com/photos/roast-crust-roast-pork-food-meal-5033970/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 1280,
+     "cao": 855
+    },
+    {
+     "file": "anh/lang-son/t1-c6/03-pixabay-8513129.jpg",
+     "src": "pixabay",
+     "id": "8513129",
+     "author": "DUCTINH91",
+     "page": "https://pixabay.com/photos/copenhagen-river-denmark-8513129/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 1280,
+     "cao": 854
     }
    ]
   },
   {
    "tinh": "lang-son",
-   "canh": "t1-c8",
+   "canh": "t1-c7",
    "vi": [
     "phở chua",
     "khâu nhục"
@@ -367,7 +317,7 @@
    "trang_thai": "Đã đủ",
    "anh": [
     {
-     "file": "anh/lang-son/t1-c8/01-pixabay-704681.jpg",
+     "file": "anh/lang-son/t1-c7/01-pixabay-704681.jpg",
      "src": "pixabay",
      "id": "704681",
      "author": "Thutruongvn",
@@ -378,7 +328,7 @@
      "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c8/02-pixabay-6751325.jpg",
+     "file": "anh/lang-son/t1-c7/02-pixabay-6751325.jpg",
      "src": "pixabay",
      "id": "6751325",
      "author": "Vu_Pham",
@@ -389,7 +339,7 @@
      "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c8/03-pixabay-6762329.jpg",
+     "file": "anh/lang-son/t1-c7/03-pixabay-6762329.jpg",
      "src": "pixabay",
      "id": "6762329",
      "author": "phamkhanhquynhtrang",
@@ -403,15 +353,66 @@
   },
   {
    "tinh": "lang-son",
+   "canh": "t1-c8",
+   "vi": [
+    "núi đá vôi",
+    "hang động"
+   ],
+   "en": [
+    "limestone karst Vietnam",
+    "cave Vietnam"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c8/01-pixabay-5389445.jpg",
+     "src": "pixabay",
+     "id": "5389445",
+     "author": "dangquangn",
+     "page": "https://pixabay.com/photos/tree-fisherman-fishing-lake-5389445/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 851,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c8/02-pixabay-1530128.jpg",
+     "src": "pixabay",
+     "id": "1530128",
+     "author": "giangchubinh",
+     "page": "https://pixabay.com/photos/ninh-binh-vietnam-love-page-an-1530128/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 924,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c8/03-pixabay-4364342.jpg",
+     "src": "pixabay",
+     "id": "4364342",
+     "author": "ThinhLa",
+     "page": "https://pixabay.com/photos/h%E1%BA%A1-long-v%E1%BB%8Bnh-h%E1%BA%A1-long-vietnam-halong-4364342/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 1280,
+     "cao": 960
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
    "canh": "t1-c9",
    "vi": [
-    "hát then",
+    "hát Then",
     "đàn tính",
     "dân tộc Tày Nùng"
    ],
    "en": [
     "Tay people Vietnam",
-    "ethnic minority Vietnam"
+    "ethnic minority Vietnam",
+    "Vietnam spring festival"
    ],
    "can": 3,
    "so_anh": 3,
@@ -429,25 +430,25 @@
      "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c9/02-pixabay-6166083.jpg",
+     "file": "anh/lang-son/t1-c9/02-pixabay-7860907.jpg",
      "src": "pixabay",
-     "id": "6166083",
-     "author": "TieuBaoTruong",
-     "page": "https://pixabay.com/photos/woman-model-young-beauty-fashion-6166083/",
+     "id": "7860907",
+     "author": "ThanhVu68",
+     "page": "https://pixabay.com/photos/ha-giang-vietnam-flower-reform-7860907/",
      "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 852,
+     "rong": 831,
      "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c9/03-pixabay-6170069.jpg",
+     "file": "anh/lang-son/t1-c9/03-pixabay-8420600.jpg",
      "src": "pixabay",
-     "id": "6170069",
-     "author": "TieuBaoTruong",
-     "page": "https://pixabay.com/photos/woman-young-traditional-costume-6170069/",
+     "id": "8420600",
+     "author": "sdg_Rai",
+     "page": "https://pixabay.com/photos/vietnam-woman-everyday-life-8420600/",
      "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 852,
+     "rong": 853,
      "cao": 1280
     }
    ]
@@ -456,12 +457,12 @@
    "tinh": "lang-son",
    "canh": "t1-c10",
    "vi": [
-    "hoa đào",
-    "lễ hội Kỳ Cùng",
-    "mùa xuân"
+    "cửa khẩu Hữu Nghị",
+    "hoa đào"
    ],
    "en": [
-    "Vietnam spring festival",
+    "Huu Nghi border gate",
+    "Vietnam China border",
     "peach blossom Vietnam"
    ],
    "can": 3,
@@ -469,14 +470,14 @@
    "trang_thai": "Đã đủ",
    "anh": [
     {
-     "file": "anh/lang-son/t1-c10/01-pixabay-7860907.jpg",
+     "file": "anh/lang-son/t1-c10/01-pixabay-8096092.jpg",
      "src": "pixabay",
-     "id": "7860907",
-     "author": "ThanhVu68",
-     "page": "https://pixabay.com/photos/ha-giang-vietnam-flower-reform-7860907/",
+     "id": "8096092",
+     "author": "pen_ash",
+     "page": "https://pixabay.com/photos/angkor-thom-gate-victory-gate-8096092/",
      "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 831,
+     "rong": 853,
      "cao": 1280
     },
     {
@@ -491,15 +492,15 @@
      "cao": 1280
     },
     {
-     "file": "anh/lang-son/t1-c10/03-pixabay-5590119.jpg",
+     "file": "anh/lang-son/t1-c10/03-pixabay-525682.jpg",
      "src": "pixabay",
-     "id": "5590119",
-     "author": "LuisSteven",
-     "page": "https://pixabay.com/photos/woman-beauty-fashion-girl-female-5590119/",
+     "id": "525682",
+     "author": "Kapa65",
+     "page": "https://pixabay.com/photos/ottifant-house-brick-emden-525682/",
      "license": "Pixabay Content License",
      "license_url": "",
-     "rong": 854,
-     "cao": 1280
+     "rong": 1280,
+     "cao": 1103
     }
    ]
   }
