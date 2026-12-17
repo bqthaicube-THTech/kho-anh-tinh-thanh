@@ -44,6 +44,7 @@ def sig(c): return "|".join(c["vi"] + c["en"])
 
 def main():
     K = T.keys()
+    print("Độ dài khóa:", {n: len(v) for n, v in K.items()}, "(Unsplash ~43 ký tự, Pixabay ~34 ký tự)")
     print("Nguồn có khóa:", [n for n in ("PIXABAY_KEY", "UNSPLASH_KEY", "PEXELS_KEY") if n in K], "+ Openverse")
     st_path = os.path.join(ROOT, "trang-thai.json")
     state = json.load(open(st_path)) if os.path.exists(st_path) else {}

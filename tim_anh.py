@@ -29,6 +29,7 @@ def keys():
     for n, alts in {"PIXABAY_KEY": ["PIXABAY_API_KEY"], "UNSPLASH_KEY": ["UNSPLASH_ACCESS_KEY"], "PEXELS_KEY": ["PEXELS_API_KEY"]}.items():
         for e in [n] + alts:
             if os.environ.get(e): k[n] = os.environ[e]
+    k = {a: b.strip().strip('"').strip("'").strip() for a, b in k.items()}
     return k
 
 import time, threading, urllib.error
