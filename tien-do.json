@@ -1,4 +1,507 @@
 {
- "cap_nhat": "2026-12-17 09:25 UTC",
- "canh": []
+ "cap_nhat": "2026-12-17 09:30 UTC",
+ "canh": [
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c1",
+   "vi": [
+    "Lạng Sơn",
+    "núi đồi biên giới"
+   ],
+   "en": [
+    "Lang Son Vietnam",
+    "northern Vietnam mountains"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c1/01-pixabay-10502957.jpg",
+     "src": "pixabay",
+     "id": "10502957",
+     "author": "Chuotanhls",
+     "page": "https://pixabay.com/photos/bride-wedding-dress-scarf-veil-sun-10502957/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 852,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c1/02-unsplash-jVZpFX5i2hY.jpg",
+     "src": "unsplash",
+     "id": "jVZpFX5i2hY",
+     "author": "Silas Baisch",
+     "page": "https://unsplash.com/photos/aerial-photo-of-islet-jVZpFX5i2hY?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1333,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c1/03-unsplash-d6HUg6B0oVQ.jpg",
+     "src": "unsplash",
+     "id": "d6HUg6B0oVQ",
+     "author": "Sascha Budde",
+     "page": "https://unsplash.com/photos/a-river-running-through-a-lush-green-valley-d6HUg6B0oVQ?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 2000,
+     "cao": 1500
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c2",
+   "vi": [
+    "cửa khẩu Hữu Nghị",
+    "cổng biên giới"
+   ],
+   "en": [
+    "Huu Nghi border gate",
+    "Vietnam China border"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c2/01-unsplash-WfB8letqgLc.jpg",
+     "src": "unsplash",
+     "id": "WfB8letqgLc",
+     "author": "Nelson Wong",
+     "page": "https://unsplash.com/photos/a-large-brick-building-with-a-steeple-and-a-tree-in-front-WfB8letqgLc?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1328,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c2/02-unsplash-G4gO4R01rs.jpg",
+     "src": "unsplash",
+     "id": "G4gO4_R01rs",
+     "author": "gabriel xu",
+     "page": "https://unsplash.com/photos/majestic-multi-tiered-waterfall-cascading-through-lush-green-mountains-G4gO4_R01rs?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1333,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c2/03-pixabay-8096092.jpg",
+     "src": "pixabay",
+     "id": "8096092",
+     "author": "pen_ash",
+     "page": "https://pixabay.com/photos/angkor-thom-gate-victory-gate-8096092/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 853,
+     "cao": 1280
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c3",
+   "vi": [
+    "núi Tô Thị",
+    "Vọng Phu"
+   ],
+   "en": [
+    "Lang Son rock",
+    "mountain pagoda Vietnam"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c3/01-unsplash-BnchtWa3X8s.jpg",
+     "src": "unsplash",
+     "id": "BnchtWa3X8s",
+     "author": "dekosukii._.",
+     "page": "https://unsplash.com/photos/a-group-of-people-pose-in-traditional-attire-BnchtWa3X8s?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1125,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c3/02-pixabay-10502957.jpg",
+     "src": "pixabay",
+     "id": "10502957",
+     "author": "Chuotanhls",
+     "page": "https://pixabay.com/photos/bride-wedding-dress-scarf-veil-sun-10502957/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 852,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c3/03-pixabay-5893180.jpg",
+     "src": "pixabay",
+     "id": "5893180",
+     "author": "仲崇军",
+     "page": "https://pixabay.com/photos/temple-stairs-mountains-buildings-5893180/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 853,
+     "cao": 1280
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c4",
+   "vi": [
+    "động Tam Thanh",
+    "hang động"
+   ],
+   "en": [
+    "Tam Thanh cave",
+    "limestone cave Vietnam"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c4/01-unsplash-TXAIsi6cGD8.jpg",
+     "src": "unsplash",
+     "id": "TXAIsi6cGD8",
+     "author": "Yoav Aziz",
+     "page": "https://unsplash.com/photos/woman-in-traditional-dress-posing-for-photographer-at-temple-TXAIsi6cGD8?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1500,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c4/02-pixabay-1269336.jpg",
+     "src": "pixabay",
+     "id": "1269336",
+     "author": "falco",
+     "page": "https://pixabay.com/photos/cave-stalactite-cave-1269336/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 960,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c4/03-pixabay-2652711.jpg",
+     "src": "pixabay",
+     "id": "2652711",
+     "author": "lstrung90",
+     "page": "https://pixabay.com/photos/flower-ngoc-lan-2652711/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 960,
+     "cao": 1280
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c5",
+   "vi": [
+    "thành nhà Mạc",
+    "di tích"
+   ],
+   "en": [
+    "ancient citadel Vietnam",
+    "old stone wall"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c5/01-unsplash-GwSWQuLZY6M.jpg",
+     "src": "unsplash",
+     "id": "GwSWQuLZY6M",
+     "author": "Michael DeMarco",
+     "page": "https://unsplash.com/photos/green-moss-on-gray-concrete-wall-GwSWQuLZY6M?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1333,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c5/02-unsplash-VXKBIYW6i8.jpg",
+     "src": "unsplash",
+     "id": "VXKBI-YW6i8",
+     "author": "Dibakar Roy",
+     "page": "https://unsplash.com/photos/crowd-watches-men-in-traditional-attire-during-a-festival-VXKBI-YW6i8?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1333,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c5/03-unsplash-r5qkPaqkf84.jpg",
+     "src": "unsplash",
+     "id": "r5qkPaqkf84",
+     "author": "Dibakar Roy",
+     "page": "https://unsplash.com/photos/people-gathered-at-a-temple-during-a-festival-r5qkPaqkf84?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1333,
+     "cao": 2000
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c6",
+   "vi": [
+    "chợ Kỳ Lừa",
+    "chợ đêm"
+   ],
+   "en": [
+    "Ky Lua market",
+    "Vietnam night market"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c6/01-pixabay-2685584.jpg",
+     "src": "pixabay",
+     "id": "2685584",
+     "author": "minhcuong",
+     "page": "https://pixabay.com/photos/flower-cactus-red-flowers-2685584/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 720,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c6/02-pixabay-2692183.jpg",
+     "src": "pixabay",
+     "id": "2692183",
+     "author": "minhcuong",
+     "page": "https://pixabay.com/photos/flower-tree-ornamental-2692183/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 720,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c6/03-unsplash-jciWLIfDKE.jpg",
+     "src": "unsplash",
+     "id": "jc-iWLIfDKE",
+     "author": "Vinh Thang",
+     "page": "https://unsplash.com/photos/a-building-with-a-sign-that-says-chua-tu-hue-jc-iWLIfDKE?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1325,
+     "cao": 2000
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c7",
+   "vi": [
+    "vịt quay Lạng Sơn",
+    "lợn quay"
+   ],
+   "en": [
+    "roast duck Vietnam",
+    "roast pork Vietnam"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c7/01-unsplash-pTcexK1TB98.jpg",
+     "src": "unsplash",
+     "id": "pTcexK1TB98",
+     "author": "Amy Tran",
+     "page": "https://unsplash.com/photos/green-vegetable-on-brown-bread-pTcexK1TB98?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1124,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c7/02-unsplash-uLmnVdviV7c.jpg",
+     "src": "unsplash",
+     "id": "uLmnVdviV7c",
+     "author": "Fujiphilm",
+     "page": "https://unsplash.com/photos/a-sandwich-and-a-bowl-of-food-on-a-table-uLmnVdviV7c?utm_source=shape_3d_hayho&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_url": "",
+     "rong": 1333,
+     "cao": 2000
+    },
+    {
+     "file": "anh/lang-son/t1-c7/03-pixabay-4046658.jpg",
+     "src": "pixabay",
+     "id": "4046658",
+     "author": "RitaE",
+     "page": "https://pixabay.com/photos/roast-pork-pig-roast-crust-rind-4046658/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 1280,
+     "cao": 966
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c8",
+   "vi": [
+    "phở chua",
+    "khâu nhục"
+   ],
+   "en": [
+    "Vietnamese noodles",
+    "Vietnamese braised pork"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c8/01-pixabay-704681.jpg",
+     "src": "pixabay",
+     "id": "704681",
+     "author": "Thutruongvn",
+     "page": "https://pixabay.com/photos/vegetarian-rice-noodle-vietnam-704681/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 850,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c8/02-pixabay-6751325.jpg",
+     "src": "pixabay",
+     "id": "6751325",
+     "author": "Vu_Pham",
+     "page": "https://pixabay.com/photos/vietnamese-cuisine-beef-noodle-dish-6751325/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 853,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c8/03-pixabay-6762329.jpg",
+     "src": "pixabay",
+     "id": "6762329",
+     "author": "phamkhanhquynhtrang",
+     "page": "https://pixabay.com/photos/canh-chua-vietnamese-sour-soup-6762329/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 853,
+     "cao": 1280
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c9",
+   "vi": [
+    "hát then",
+    "đàn tính",
+    "dân tộc Tày Nùng"
+   ],
+   "en": [
+    "Tay people Vietnam",
+    "ethnic minority Vietnam"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c9/01-pixabay-3524704.jpg",
+     "src": "pixabay",
+     "id": "3524704",
+     "author": "HeAlwaySmile",
+     "page": "https://pixabay.com/photos/lotus-teen-pretty-female-hair-3524704/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 811,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c9/02-pixabay-6166083.jpg",
+     "src": "pixabay",
+     "id": "6166083",
+     "author": "TieuBaoTruong",
+     "page": "https://pixabay.com/photos/woman-model-young-beauty-fashion-6166083/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 852,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c9/03-pixabay-6170069.jpg",
+     "src": "pixabay",
+     "id": "6170069",
+     "author": "TieuBaoTruong",
+     "page": "https://pixabay.com/photos/woman-young-traditional-costume-6170069/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 852,
+     "cao": 1280
+    }
+   ]
+  },
+  {
+   "tinh": "lang-son",
+   "canh": "t1-c10",
+   "vi": [
+    "hoa đào",
+    "lễ hội Kỳ Cùng",
+    "mùa xuân"
+   ],
+   "en": [
+    "Vietnam spring festival",
+    "peach blossom Vietnam"
+   ],
+   "can": 3,
+   "so_anh": 3,
+   "trang_thai": "Đã đủ",
+   "anh": [
+    {
+     "file": "anh/lang-son/t1-c10/01-pixabay-7860907.jpg",
+     "src": "pixabay",
+     "id": "7860907",
+     "author": "ThanhVu68",
+     "page": "https://pixabay.com/photos/ha-giang-vietnam-flower-reform-7860907/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 831,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c10/02-pixabay-7288736.jpg",
+     "src": "pixabay",
+     "id": "7288736",
+     "author": "TieuBaoTruong",
+     "page": "https://pixabay.com/photos/girl-model-meadow-flowers-7288736/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 853,
+     "cao": 1280
+    },
+    {
+     "file": "anh/lang-son/t1-c10/03-pixabay-5590119.jpg",
+     "src": "pixabay",
+     "id": "5590119",
+     "author": "LuisSteven",
+     "page": "https://pixabay.com/photos/woman-beauty-fashion-girl-female-5590119/",
+     "license": "Pixabay Content License",
+     "license_url": "",
+     "rong": 854,
+     "cao": 1280
+    }
+   ]
+  }
+ ]
 }

@@ -1,1 +1,42 @@
-{}
+{
+ "lang-son/t1-c1": {
+  "thu": 0,
+  "sig": "Lạng Sơn|núi đồi biên giới|Lang Son Vietnam|northern Vietnam mountains"
+ },
+ "lang-son/t1-c2": {
+  "thu": 0,
+  "sig": "cửa khẩu Hữu Nghị|cổng biên giới|Huu Nghi border gate|Vietnam China border"
+ },
+ "lang-son/t1-c3": {
+  "thu": 0,
+  "sig": "núi Tô Thị|Vọng Phu|Lang Son rock|mountain pagoda Vietnam"
+ },
+ "lang-son/t1-c4": {
+  "thu": 0,
+  "sig": "động Tam Thanh|hang động|Tam Thanh cave|limestone cave Vietnam"
+ },
+ "lang-son/t1-c5": {
+  "thu": 0,
+  "sig": "thành nhà Mạc|di tích|ancient citadel Vietnam|old stone wall"
+ },
+ "lang-son/t1-c6": {
+  "thu": 0,
+  "sig": "chợ Kỳ Lừa|chợ đêm|Ky Lua market|Vietnam night market"
+ },
+ "lang-son/t1-c7": {
+  "thu": 0,
+  "sig": "vịt quay Lạng Sơn|lợn quay|roast duck Vietnam|roast pork Vietnam"
+ },
+ "lang-son/t1-c8": {
+  "thu": 0,
+  "sig": "phở chua|khâu nhục|Vietnamese noodles|Vietnamese braised pork"
+ },
+ "lang-son/t1-c9": {
+  "thu": 0,
+  "sig": "hát then|đàn tính|dân tộc Tày Nùng|Tay people Vietnam|ethnic minority Vietnam"
+ },
+ "lang-son/t1-c10": {
+  "thu": 0,
+  "sig": "hoa đào|lễ hội Kỳ Cùng|mùa xuân|Vietnam spring festival|peach blossom Vietnam"
+ }
+}
